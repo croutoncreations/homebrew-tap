@@ -1,26 +1,26 @@
 class AgentLibraryCli < Formula
   desc "Simple remote file management for Agent Library"
   homepage "https://github.com/croutoncreations/agent-library-cli"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
   on_macos do
     on_arm do
-      url "https://github.com/croutoncreations/agent-library-cli/releases/download/v0.1.3/agent-library-cli_0.1.3_darwin_arm64.tar.gz"
-      sha256 "1534f47f370bdcf51a5fa00e652c690e83e048c59fa49b8e11a0f641a19ed92f"
+      url "https://github.com/croutoncreations/agent-library-cli/releases/download/v0.1.4/agent-library-cli_0.1.4_darwin_arm64.tar.gz"
+      sha256 "ec0f25b7716e04435f4cbba408b1756257f0197bde7ff034e3740ed1ec4b47bd"
     end
     on_intel do
-      url "https://github.com/croutoncreations/agent-library-cli/releases/download/v0.1.3/agent-library-cli_0.1.3_darwin_amd64.tar.gz"
-      sha256 "55bddcdbeb1c28bc7a4fdbcdc9298f3c235a24bc3d7df318ca428fd78b7425fa"
+      url "https://github.com/croutoncreations/agent-library-cli/releases/download/v0.1.4/agent-library-cli_0.1.4_darwin_amd64.tar.gz"
+      sha256 "330d89ba6b3b38e5ade5f8100decd9ae9997e423f2ac0fcc1fbba210aff57564"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/croutoncreations/agent-library-cli/releases/download/v0.1.3/agent-library-cli_0.1.3_linux_arm64.tar.gz"
-      sha256 "0a7ffcf16ef43c1fef824ee2a99bffba69882d8b29cb99b72a157561113d684b"
+      url "https://github.com/croutoncreations/agent-library-cli/releases/download/v0.1.4/agent-library-cli_0.1.4_linux_arm64.tar.gz"
+      sha256 "9c6316b9c3df45670f2f80a3a7f177ad38adee636c1d45cc1581c117e1304169"
     end
     on_intel do
-      url "https://github.com/croutoncreations/agent-library-cli/releases/download/v0.1.3/agent-library-cli_0.1.3_linux_amd64.tar.gz"
-      sha256 "8b977f20450a353e6cfb8ba9056e14b79cfcb2e9a77ee48dfc0ee982ad80b400"
+      url "https://github.com/croutoncreations/agent-library-cli/releases/download/v0.1.4/agent-library-cli_0.1.4_linux_amd64.tar.gz"
+      sha256 "ce79ce38dc5cbae5de8f2a0f941c793f4b7fa7e1cdeb02bcec94bff464426081"
     end
   end
 
